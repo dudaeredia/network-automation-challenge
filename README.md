@@ -12,7 +12,7 @@ Este projeto foi desenvolvido como parte de um desafio técnico, testado em **ba
 
 Assista à demonstração completa do projeto em funcionamento — aplicação de VLANs e hostname, backup da configuração, validação e teste do alerta de divergência:
 
-**[▶ Assistir no YouTube](COLE_AQUI_O_LINK_DO_YOUTUBE)**
+**[▶ Assistir no YouTube](https://youtu.be/rUJJ8u32ADc)**
 
 > O vídeo não é versionado neste repositório por exceder o limite de 100MB do GitHub.
 
@@ -175,7 +175,7 @@ Todas as capturas de tela e o vídeo de demonstração estão na pasta [`evidenc
 | CLI do switch — `show vlan brief` com as VLANs criadas | `evidencias/08-cli-show-vlan-brief.png` |
 | CLI do switch — alteração manual de VLAN (usada para testar o alerta) | `evidencias/09-alteracao-vlan-cli.png` |
 | Validação detectando e alertando divergência | `evidencias/10-validacao-divergencia.png` |
-| Vídeo de demonstração completa | [Assistir no YouTube](COLE_AQUI_O_LINK_DO_YOUTUBE) |
+| Vídeo de demonstração completa | [Assistir no YouTube](https://youtu.be/rUJJ8u32ADc) |
 
 ---
 
