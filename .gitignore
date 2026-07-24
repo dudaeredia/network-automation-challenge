@@ -1,0 +1,22 @@
+# Ambientes virtuais
+venv/
+.venv/
+env/
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Configurações de IDE
+.vscode/
+.idea/
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# Credenciais reais de laboratório (mantenha config.py apenas como exemplo)
+config.local.py
+
+# Vídeo de demonstração (acima do limite de 100MB do GitHub — hospedado no YouTube)
+evidencias/demo.mp4
