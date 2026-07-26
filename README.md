@@ -42,7 +42,7 @@ O projeto é dividido em duas camadas:
 ## 🗂️ Estrutura do repositório
 
 ```
-Cisco-switch-automation/
+network-automation-p1/
 ├── app.py                  # Interface gráfica (Tkinter)
 ├── config.py                # Dados de conexão do switch (IP, usuário, senha)
 ├── configure_switch.py      # Aplica VLANs + hostname e salva na NVRAM
@@ -68,8 +68,8 @@ Cisco-switch-automation/
 Clone o repositório e instale as dependências:
 
 ```bash
-git clone <URL_DESTE_REPOSITORIO>
-cd Cisco-switch-automation
+git clone https://github.com/dudaeredia/network-automation-p1.git
+cd network-automation-p1
 pip install -r requirements.txt
 ```
 
